@@ -1,0 +1,72 @@
+* {
+  font-family: Maple Mono;
+  background: transparent;
+  color: #acf489;
+}
+
+#window {
+  color: #acf489;
+  border-color: #acf489;
+  border-style: solid;
+  border-width: 1px;
+
+  /*Linear gradient background instead of standard background, because it makes cleaner border-radius cuts, issa bug :p*/
+  background-image: linear-gradient(to bottom, #ff779a 100%);
+  border-radius: 14px;
+}
+#scroll {
+  border-top-style: solid;
+  border-width: 1px;
+  border-color: #acf489;
+}
+#inner-box {
+  padding-top: 12px;
+}
+#entry {
+  border-style: none;
+  border-color: #fffbec;
+  color: #fffbec;
+  padding: 6px;
+  margin-bottom: 8px;
+  margin-left: 12px;
+  margin-right: 12;
+
+  border-radius: 12px;
+}
+
+#entry:selected {
+  background: #ff9090;
+  color: #fffbec;
+  font-weight: bold;
+  outline: none;
+}
+
+#input {
+  background-color: #ffdada;
+  color: #acf489;
+  border-color: #acf489;
+
+  border-style: none;
+  border-bottom-style: solid;
+  border-width: 1px;
+
+  font-style: normal;
+
+  border-radius: 8;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+
+  padding: 12px;
+  margin: 8px;
+}
+#input:focus {
+  background: #ff9090;
+  background-color: #ff9090;
+  border-color: #acf489;
+  font-style: italic;
+}
+
+#img {
+  padding: 4px;
+  margin-right: 6px;
+}
